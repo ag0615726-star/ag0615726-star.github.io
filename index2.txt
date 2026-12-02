@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday يا كوتي 🥰</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Happy Birthday يا كوتي 🥰">
+<meta property="og:description" content="كل سنة وإنت طيب 🎂 في جواب صغير مستنيك جوه">
+<meta property="og:image" content="https://ag0615726-star.github.io/IMG_20261202_232220_196.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://ag0615726-star.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ag0615726-star.github.io/IMG_20261202_232220_196.jpg">
+<style>
+body{font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif}button,input{font-family:inherit}
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: #fbf4f1; }
+.lt-wrap { min-height: 100vh; box-sizing: border-box; padding: 40px 20px 56px; display: flex; justify-content: center; align-items: flex-start; background: linear-gradient(#fbf4f1, #f6e6e1); color: #2b2b35; text-align: center; }
+.lt-lock, .lt-env-stage { width: 100%; max-width: 360px; display: flex; flex-direction: column; align-items: center; gap: 14px; padding-top: 48px; }
+.lt-wrap h1 { font-family: serif; font-size: 36px; font-weight: 400; margin: 0; }
+.lt-heart { font-size: 40px; }
+.lt-sub { margin: 0; color: #6b6b78; font-size: 16px; }
+.lt-input { width: 100%; box-sizing: border-box; height: 52px; border: 1px solid #e3c9c2; border-radius: 12px; background: #fff; text-align: center; font-size: 20px; letter-spacing: 2px; font-family: inherit; color: #2b2b35; }
+.lt-input.is-err { border-color: #d64545; }
+.lt-hint { margin: 0; color: #6b6b78; font-size: 15px; }
+.lt-err { margin: 0; color: #d64545; font-size: 14px; }
+.lt-btn { min-height: 48px; padding: 0 40px; border: 0; border-radius: 24px; background: #c98f86; color: #fff; font-size: 16px; font-family: inherit; cursor: pointer; }
+.lt-env { position: relative; width: 280px; height: 190px; margin-top: 70px; border: 0; padding: 0; background: none; cursor: pointer; }
+.lt-env span { position: absolute; display: block; }
+.lt-back { inset: 0; background: #e8b9b0; border-radius: 8px; }
+.lt-paper { left: 18px; right: 18px; top: 10px; height: 160px; background: #fff; border-radius: 6px; z-index: 1; transition: transform .8s ease .3s; box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.lt-front { inset: 0; z-index: 2; border-radius: 8px; background: linear-gradient(to top left, #f0c8c0 50%, transparent 50%) left / 50% 100% no-repeat, linear-gradient(to top right, #f0c8c0 50%, transparent 50%) right / 50% 100% no-repeat; }
+.lt-flap { left: 0; right: 0; top: 0; height: 110px; z-index: 3; background: #d9a198; clip-path: polygon(0 0, 100% 0, 50% 100%); transform-origin: top; transition: transform .6s ease; }
+.lt-seal { left: 50%; top: 86px; transform: translateX(-50%); z-index: 4; width: 36px; height: 36px; line-height: 36px; border-radius: 50%; background: #b5413f; color: #fff; font-size: 16px; transition: opacity .3s; }
+.lt-env.is-open .lt-flap { transform: rotateX(180deg); z-index: 0; }
+.lt-env.is-open .lt-seal { opacity: 0; }
+.lt-env.is-open .lt-paper { transform: translateY(-70px); }
+.lt-tap { margin: 0; color: #6b6b78; font-size: 14px; min-height: 20px; }
+.lt-letter { width: 100%; max-width: 520px; background: #fffdfb; border-radius: 16px; padding: 32px 24px 24px; box-shadow: 0 2px 16px rgba(150,90,80,.15); text-align: start; animation: lt-in .8s ease; }
+.lt-letter h2 { font-family: serif; font-weight: 400; font-size: 26px; margin: 0 0 16px; }
+.lt-letter p { font-size: 17px; line-height: 1.9; margin: 0 0 14px; }
+.lt-sign { text-align: end; font-weight: 600; margin-top: 8px; }
+.lt-photo { margin: 20px 0 0; }
+.lt-photo img { width: 100%; max-height: 520px; object-fit: cover; object-position: top; border-radius: 16px; display: block; }
+@keyframes lt-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+.lt-wrap.s-lock { background: linear-gradient(#f4f5f8, #e6e8ee); align-items: center; }
+.lt-lock { padding-top: 0; max-width: 380px; }
+.lt-card { width: 100%; box-sizing: border-box; background: #fff; border-radius: 32px; padding: 36px 24px 28px; box-shadow: 0 10px 40px rgba(60,60,100,.15); display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.lt-bear { font-size: 64px; line-height: 1; }
+.lt-card h1 { font-family: inherit; font-size: 28px; font-weight: 800; }
+.lt-card .lt-sub { font-size: 14px; }
+.lt-card .lt-input { background: #f3f4f8; border: 1px solid transparent; border-radius: 16px; font-size: 18px; letter-spacing: 0; }
+.lt-card .lt-input.is-err { border-color: #d64545; }
+.lt-card .lt-btn { width: 100%; height: 52px; border-radius: 16px; background: linear-gradient(90deg, #f78fb3, #a78bfa); font-weight: 700; box-shadow: 0 6px 16px rgba(167,139,250,.4); }
+.lt-card .lt-hint { font-size: 13px; }
+
+.lt-wrap.s-env { background: linear-gradient(#f4f5f8, #e6e8ee); align-items: center; }
+.lt-env-stage { padding-top: 0; gap: 10px; }
+.lt-etitle { font-family: inherit !important; font-weight: 800 !important; font-size: 28px !important; color: #2b2b35; }
+.lt-env { margin-top: 56px; }
+.lt-env .lt-back { background: #c9a3b6; }
+.lt-env .lt-front { background: linear-gradient(to top left, #d9b5c6 50%, transparent 50%) left / 50% 100% no-repeat, linear-gradient(to top right, #d9b5c6 50%, transparent 50%) right / 50% 100% no-repeat; }
+.lt-env .lt-flap { background: #b88aa0; }
+.lt-env .lt-seal { background: #a8687f; }
+.lt-paper { padding: 22px 16px 0; box-sizing: border-box; }
+.lt-paper i { display: block; height: 5px; border-radius: 3px; background: #f4b6c2; margin-bottom: 12px; }
+.lt-paper i:nth-child(2) { background: #c4b5f5; width: 60%; margin-inline-start: auto; }
+.lt-h { color: #6da4f0; font-size: 18px; z-index: 5; }
+.lt-h1 { left: -6px; top: 40px; } .lt-h2 { right: -6px; top: 20px; } .lt-h3 { right: 30px; top: -28px; font-size: 14px; }
+.lt-env.is-open .lt-h { opacity: 0; }
+.lt-tap { color: #6b6b78; font-size: 15px; margin-top: 28px; }
+.lt-env .lt-front { background: #d9b5c6; clip-path: polygon(0 0, 50% 58%, 100% 0, 100% 100%, 0 100%); }
+
+</style>
+</head>
+<body>
+<main class="lt-wrap s-lock" id="app" dir="rtl" lang="ar"></main>
+<script>
+var HINT='تاريخ بدايتنا',PASS=['17','9','2026'];
+var LETTER=[
+  'كل سنة وانت طيب يا نورعيني وعقبال مليون سنة وانت معايا يا اغلي راجل في حياتي ودنيا كلها مش عارفة اقولك ايه غير اني مبسوطة اوي انك في حياتي وانك بقيت اقرب حد ليا، بحب كلامنا سوا وخناقتنا الي مبتخلصش 😂😂',
+  'وكل تفاصيلنا حتى الحاجات الصغيرة اللي ممكن انت متاخدش بالك منها بحب اني احكيلك يومي وابقى عايزة اقولك على اي حاجة بتحصل',
+  'نفسي اشوفك دايما مبسوط وناجح وتحقق كل حاجة نفسك فيها واكون جنبك في كل حاجة حلوة جاية ليك وحتى لو الدنيا مش ماشية زي ما انت عايز انا هفضل جمبك ونعدي كل حاجة سوا.',
+  'عايزاك تعرف انك غالي عندي اوي وانك مش مجرد حد بحبه وخلاص، انت بقيت جزء من يومي ومن حياتي ومش متخيلة تفاصيل كتير من غيرك.',
+  'يارب السنة دي تكون احلى.',
+];
+var app=document.getElementById('app');
+function check(v){var en=v.replace(/[٠-٩]/g,function(d){return String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))});var p=en.split(/[^0-9]+/).filter(Boolean);return p.length===3&&p.every(function(x,i){return String(Number(x))===PASS[i]})}
+function lock(){app.className='lt-wrap s-lock';app.innerHTML='<section class="lt-lock"><div class="lt-card"><div class="lt-bear">🧸</div><h1>استنى استنى! 🔒</h1><p class="lt-sub">الجواب ده سر... اكتب الباسوورد</p><input class="lt-input" id="pw" dir="rtl" placeholder="اكتب الباسوورد" aria-label="الباسوورد"><p class="lt-err" id="err" style="display:none">الباسوورد غلط، جرب تاني</p><button type="button" class="lt-btn" id="go">افتح الجواب 🥺</button><p class="lt-hint">Hint: 😏 '+HINT+'</p></div></section>';
+var pw=document.getElementById('pw'),err=document.getElementById('err');
+function t(){if(check(pw.value)){env()}else{err.style.display='block';pw.classList.add('is-err')}}
+document.getElementById('go').onclick=t;pw.onkeydown=function(e){if(e.key==='Enter')t()};pw.oninput=function(){err.style.display='none';pw.classList.remove('is-err')}}
+function env(){app.className='lt-wrap s-env';app.innerHTML='<section class="lt-env-stage"><h1 class="lt-etitle">شاطر</h1><button type="button" class="lt-env" id="env" aria-label="افتح الجواب"><span class="lt-paper"><i></i><i></i><i></i></span><span class="lt-back"></span><span class="lt-front"></span><span class="lt-flap"></span><span class="lt-seal">❤</span><span class="lt-h lt-h1">♡</span><span class="lt-h lt-h2">♡</span><span class="lt-h lt-h3">♡</span></button><p class="lt-tap" id="tap">دوس ع الجواب</p></section>';
+document.getElementById('env').onclick=function(){this.classList.add('is-open');document.getElementById('tap').textContent='';setTimeout(letter,1100)}}
+function letter(){app.className='lt-wrap';app.innerHTML='<article class="lt-letter"><h2>لـ حبيبي 🤍</h2>'+LETTER.map(function(p){return '<p>'+p+'</p>'}).join('')+'<p class="lt-sign">سوما حبيبتك</p><figure class="lt-photo"><img src="IMG_20261202_232224_184.jpg" alt="صورة"></figure></article>'}
+lock();
+</script>
+</body>
+</html>
